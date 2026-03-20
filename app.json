@@ -1,0 +1,52 @@
+{
+  "expo": {
+    "name": "Vigía Joven 2.0",
+    "slug": "vigia-joven",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#7A37A5"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.vigiajoven.app",
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "Esta app necesita acceso a tu ubicación para mostrar rutas seguras cercanas en caso de emergencia."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#7A37A5"
+      },
+      "package": "com.vigiajoven.app",
+      "permissions": [
+        "ACCESS_FINE_LOCATION",
+        "ACCESS_COARSE_LOCATION",
+        "CALL_PHONE",
+        "SEND_SMS"
+      ]
+    },
+    "web": {
+      "favicon": "./assets/favicon.png",
+      "bundler": "metro"
+    },
+    "plugins": [
+      "expo-router"
+    ],
+    "extra": {
+      "router": {
+        "origin": false
+      },
+      "eas": {
+        "projectId": "vigia-joven-2-0"
+      }
+    },
+    "owner": "vigia-joven"
+  }
+}
