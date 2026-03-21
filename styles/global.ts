@@ -133,11 +133,13 @@ export const GlobalStyles = StyleSheet.create({
   },
   
   // Espaciado
+  mb4: { marginBottom: 4 },
   mb8: { marginBottom: 8 },
   mb12: { marginBottom: 12 },
   mb16: { marginBottom: 16 },
   mb20: { marginBottom: 20 },
   mb24: { marginBottom: 24 },
+  mb40: { marginBottom: 40 },
   mt8: { marginTop: 8 },
   mt12: { marginTop: 12 },
   mt16: { marginTop: 16 },
